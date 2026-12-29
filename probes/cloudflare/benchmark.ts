@@ -19,5 +19,5 @@ for (const kib of [0, 64, 1024, 5120]) {
     const cpu = process.cpuUsage(begin);
     samples.push({ cpuMs: (cpu.user + cpu.system) / 1000, mimeBytes: raw.length });
   }
-  console.log(JSON.stringify({ runtime: "Node.js on local Pi; NOT Cloudflare", kib, samples }));
+  console.log(JSON.stringify({ runtime: "local", kib, samples }));
 }

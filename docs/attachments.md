@@ -1,3 +1,9 @@
+---
+layout: guide
+lang: en
+title: Email attachments
+---
+
 # Email attachments
 
 ## Attach a file
@@ -23,7 +29,7 @@ Pass the file's bytes as canonical base64 in `message.attachments`. This `create
 
 Use the same `message` with `send_email` and add a caller-generated UUID `requestId` to send directly. Supply actual encoded bytes, without a `data:` prefix. The server does not open file paths, resolve client file IDs, or download URLs.
 
-For an inline image, set `contentId` on the attachment and refer to it from `message.html`, for example `<img src="cid:chart" alt="Quarterly sales">` for `contentId: "chart"`. The [HTML draft example](../examples/czech-html-draft.json) contains a complete PNG as an ordinary attachment. To display it inline, add the matching content ID and image tag; replace its recipient before use.
+For an inline image, set `contentId` on the attachment and refer to it from `message.html`, for example `<img src="cid:chart" alt="Quarterly sales">` for `contentId: "chart"`. The [HTML draft example](https://github.com/aichi/email-mcp/blob/main/examples/czech-html-draft.json) contains a complete PNG as an ordinary attachment. To display it inline, add the matching content ID and image tag; replace its recipient before use.
 
 ## Forward, send, or retrieve existing attachments
 

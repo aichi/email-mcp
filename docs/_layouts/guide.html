@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ page.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · Seznam Email MCP</title>
+  <link rel="stylesheet" href="{{ '/guide.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <span class="brand"><span class="mark" aria-hidden="true">eM</span> Seznam Email MCP</span>
+    <nav aria-label="{% if page.lang == 'cs' %}Jazyk{% else %}Language{% endif %}">
+      <a href="{{ '/' | relative_url }}" lang="en" hreflang="en" {% if page.name == 'index.md' %}aria-current="page"{% endif %}>English</a>
+      <a href="{{ '/cs.html' | relative_url }}" lang="cs" hreflang="cs" {% if page.name == 'cs.md' %}aria-current="page"{% endif %}>Česky</a>
+    </nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer>Seznam Email MCP · <a href="https://github.com/aichi/email-mcp">GitHub</a> · MIT</footer>
+</body>
+</html>

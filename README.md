@@ -2,6 +2,8 @@
 
 Connect an MCP client to your Seznam mailbox to search and read email, work with attachments, write drafts, and send messages. The server uses Seznam OAuth and standard IMAP/SMTP.
 
+**User guide: [English](docs/index.md) · [Česky](docs/cs.md).** Follow the steps for your client, from connecting your mailbox to reviewing your first draft.
+
 - **Local (stdio):** Follow the quick start below. One process serves one mailbox; access and refresh tokens stay in memory.
 - **Remote (HTTPS):** [Deploy a Cloudflare Worker](docs/cloudflare.md) for ChatGPT, Claude, or another OAuth-capable MCP client. You control the mailbox allowlist, and sessions persist encrypted. There is no shared public endpoint.
 
@@ -51,26 +53,14 @@ For clients using an `mcpServers` configuration:
 }
 ```
 
-Use absolute paths so this works regardless of the client's working directory. For OpenCode, use its `mcp` configuration format:
+Use absolute paths so this works regardless of the client's working directory. With OpenCode, register the local server from the command line:
 
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "seznam-email": {
-      "type": "local",
-      "command": [
-        "node",
-        "--env-file=/absolute/path/to/email-mcp/.env",
-        "/absolute/path/to/email-mcp/dist/index.js"
-      ],
-      "enabled": true
-    }
-  }
-}
+```sh
+opencode mcp add seznam-email --global -- node "--env-file=/absolute/path/to/email-mcp/.env" "/absolute/path/to/email-mcp/dist/index.js"
+opencode mcp list
 ```
 
-Restart your MCP client after changing its configuration. For OpenCode, quit and restart it.
+Claude Desktop must be fully quit and reopened after editing its configuration. OpenCode reloads its MCP configuration on save.
 
 ### 3. Log in
 

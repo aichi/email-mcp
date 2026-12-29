@@ -1,0 +1,5 @@
+title: Seznam Email MCP
+plugins:
+  - jekyll-relative-links
+exclude:
+  - local/

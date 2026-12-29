@@ -1,3 +1,9 @@
+---
+layout: guide
+lang: en
+title: Hosted architecture and portability
+---
+
 # Hosted architecture and portability
 
 The [Cloudflare deployment](cloudflare.md) is the supported remote host. The local stdio server and hosted server share message schemas, MIME composition, IMAP/SMTP operations and the MCP catalog in `src/`.

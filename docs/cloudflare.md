@@ -1,3 +1,9 @@
+---
+layout: guide
+lang: en
+title: Self-host on Cloudflare
+---
+
 # Self-host on Cloudflare
 
 Each installation has its own HTTPS endpoint, Seznam OAuth app, mailbox allowlist and storage. The endpoint must be reachable by remote MCP clients and their browsers for OAuth; no mailbox can link or use tools unless its Seznam-verified address is on your allowlist. This project does not offer a public demo.
