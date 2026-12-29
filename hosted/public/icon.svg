@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">eM — Email MCP</title>
+  <desc id="desc">An orange handwritten eM monogram on a warm white rounded square.</desc>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#FFF8F0"/>
+  <g fill="none" stroke="#F47721" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="27" d="M 98 278 C 133 279 187 259 204 237 C 226 207 197 181 163 195 C 117 213 89 268 112 301 C 132 333 182 319 218 289"/>
+    <path stroke-width="28" d="M 241 317 C 251 278 266 215 286 170 C 293 155 303 161 303 178 C 303 213 299 251 303 271 C 322 239 348 197 371 171 C 383 157 398 154 395 177 C 389 216 375 271 376 299 C 377 319 390 323 411 308"/>
+    <path stroke-width="13" d="M 120 369 C 193 385 304 383 382 357"/>
+  </g>
+</svg>

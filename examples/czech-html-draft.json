@@ -1,0 +1,15 @@
+{
+  "message": {
+    "to": ["recipient@example.com"],
+    "subject": "Test MCP: český HTML e-mail s obrázkem",
+    "text": "Ahoj Michale,\n\ntoto je test českého HTML e-mailu vytvořeného pomocí AI agenta. Ověřujeme správné zobrazení diakritiky: příliš žluťoučký kůň úpěl ďábelské ódy.\n\nV příloze je malý náhodně vygenerovaný barevný obrázek.\n\nMěj se, Michal",
+    "html": "<!doctype html><html lang=\"cs\"><body><h2>Ahoj Michale!</h2><p>Toto je <strong>test českého HTML e-mailu</strong> vytvořeného pomocí AI agenta.</p><p>Ověřujeme diakritiku: <em>příliš žluťoučký kůň úpěl ďábelské ódy</em>.</p><p>V příloze je malý náhodně vygenerovaný barevný obrázek.</p><p>Měj se,<br>Michal</p></body></html>",
+    "attachments": [
+      {
+        "filename": "nahodny-obrazek.png",
+        "contentType": "image/png",
+        "contentBase64": "iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAA00lEQVR4nAHIADf/AI/IQfvmLlCGJX3wOia14z2AeDpb0hDBAQBRwcZ+cwOT9DPtXm1DktmWPw+fekv+0pkAOkSyaAfq5GYJ2s3DVRKMoRlZaFF6EqreAMGKYgPSEUTS3k8TlgFFfI1GgVVWe9yRfwDT9ePpONuTlP5EBOW2wuSfRDkkZX+RmtIApc74JNkJXg0nvemoT9MQMoXhZCPIgAjTAGnSOz5lRRxlvzrwcbXijWexPqLVmu+AWAB40z0HOTT//xSL29oQVl3z5Ht8dzZnoxFUv2BA3D6ZxQAAAABJRU5ErkJggg=="
+      }
+    ]
+  }
+}

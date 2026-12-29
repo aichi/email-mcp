@@ -1,0 +1,15 @@
+{
+  "name": "seznam-email-mcp",
+  "main": "index.ts",
+  "compatibility_date": "2025-10-11",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "observability": { "enabled": false },
+  // Manage PUBLIC_ORIGIN and ALLOWED_EMAILS on the Worker, outside Git.
+  "keep_vars": true,
+  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }],
+  "durable_objects": { "bindings": [{ "name": "MAILBOXES", "class_name": "Mailbox" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Mailbox"] }]
+}

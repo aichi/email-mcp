@@ -1,0 +1,39 @@
+{
+  "name": "seznam-email-mcp",
+  "version": "0.1.12",
+  "license": "MIT",
+  "private": true,
+  "description": "Local Seznam Email MCP server with OAuth, IMAP and SMTP",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=.env dist/index.js",
+    "dev": "tsx --env-file-if-exists=.env src/index.ts",
+    "test": "tsx --test test/*.test.ts",
+    "check": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json && tsc -p hosted/tsconfig.json",
+    "deploy:cloudflare": "npx wrangler@4.45.0 deploy --config hosted/wrangler.local.jsonc"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.2.3",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "html-to-text": "^10.0.1",
+    "htmlparser2": "^10.1.0",
+    "imapflow": "^1.0.0",
+    "mailparser": "^3.15.4",
+    "nodemailer": "^10.6.6",
+    "open": "^10.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251011.0",
+    "@types/html-to-text": "^9.0.4",
+    "@types/mailparser": "^3.4.0",
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "^7.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

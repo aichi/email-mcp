@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+# Machine-local MCP installation; portable configuration examples are in README.md.
+opencode.json
+.wrangler/
+.dev.vars
+.dev.vars.*
+/hosted/wrangler*.jsonc
+!/hosted/wrangler.example.jsonc
+probes/cloudflare/bundle/
+bundle/
+*.cpuprofile
